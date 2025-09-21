@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                                  /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "module": "commonjs",                                /* Specify what module code is generated. */
+    "outDir": "dist",                                   /* Specify an output folder for all emitted files. */
+    "esModuleInterop": true,                             /* Emit additional JavaScript to ease support for importing CommonJS modules. This enables 'allowSyntheticDefaultImports' for type compatibility. */
+    "forceConsistentCasingInFileNames": true,            /* Ensure that casing is correct in imports. */
+    "strict": true,                                      /* Enable all strict type-checking options. */
+    "skipLibCheck": true,                                 /* Skip type checking all .d.ts files. */
+    "moduleResolution": "node",
+    "noEmit": false, // Set to false for direct TypeScript execution
+  },
+  "include": [
+    "src"
+  ]
+}
+
+
+// {
+//   "compilerOptions": {
+//     "target": "es6", // or a more recent ecmascript version
+//     "experimentalDecorators": true,
+//     "emitDecoratorMetadata": true,
+//     "module": "commonjs", // Or adjust based on your module format
+//     "outDir": "./build", // Optional output directory for compiled JavaScript
+//     "strict": true,
+//     "esModuleInterop": true,
+//     "forceConsistentCasingInFileNames": true,
+//     "noEmit": true, // Set to false for direct TypeScript execution
+//     "skipLibCheck": true,
+//     // ... other options
+//     "moduleResolution": "node" // Replace 'esModuleResolution' with 'moduleResolution'
+//     // Remove "elementAt" if not required by a specific library
+//   },
+//   "include": [
+//     "src"
+//   ]
+// }
